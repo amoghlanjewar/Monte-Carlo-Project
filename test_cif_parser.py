@@ -115,7 +115,7 @@ for cif_file in test_files:
     
     try:
         data = parse_cif_fallback(cif_file)
-        print(f"✅ Successfully parsed {cif_file}")
+        print(f" Successfully parsed {cif_file}")
         print(f"\nFormula: {data['formula']}")
         print(f"\nCell Parameters:")
         print(f"  a = {data['cell_params']['a']:.4f} Å")
@@ -139,5 +139,5 @@ for cif_file in test_files:
                       f"x={atom.get('fract_x', '?')}, y={atom.get('fract_y', '?')}, z={atom.get('fract_z', '?')}")
         print(f"Density: {data['density']:.4f} g/cm³")
     except Exception as e:
-        print(f"❌ Error: {e}")
+        print(f" Error: {e}")
         sys.exit(1)
