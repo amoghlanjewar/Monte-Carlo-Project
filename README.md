@@ -71,7 +71,7 @@ From the main window, click **START NEW SIMULATION** to open the CIF Structure A
 ## 🧪 Usage
 
 1. **Launch** `main.py` to open the CrysMonte Simulator landing page.
-2. **Load a CIF file** via the CIF Structure Analyzer — sample structures are provided in the `For DFT/` folder.
+2. **Load a CIF file** via the CIF Structure Analyzer.
 3. **Review** the parsed structural properties: formula, space group, lattice parameters, atomic sites, and density.
 4. **Proceed to Simulation Tools** to run Monte Carlo simulations on the loaded structure.
 5. **Export results** to CSV for external plotting and analysis.
@@ -102,7 +102,27 @@ The `For DFT/` directory includes example CIF files for the fast oxide-ion condu
 
 ## 📜 License
 
-This project is open source. Add your preferred license (e.g., MIT) here.
+MIT License
+
+Copyright (c) 2025 Amogh Lanjewar   
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 ---
 
